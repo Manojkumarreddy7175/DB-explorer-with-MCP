@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# SQLite database — don't commit, it's auto-generated
+sample.db
+
+# Logs
+*.log
+stderr.log
+
+# Environment variables (if you add secrets later)
+.env
+
+# OS
+.DS_Store
+Thumbs.db
